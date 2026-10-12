@@ -146,3 +146,24 @@ Dabei habe ich gelernt:
 Besonders hilfreich war der simulierte Helpdesk-Fall INC-001, bei dem ich die Fehlerursache selbstständig ermitteln und die Funktion anschließend überprüfen konnte.
 
 Das Projekt hat mein Verständnis für Windows-Systemadministration, IT-Sicherheit und strukturiertes Troubleshooting vertieft.
+
+
+## Screenshots 
+
+### Active Directory Structure 
+![Active Directory Structure](screenshots/01-active%20directory-structure%20.png) 
+
+### Windows 11 Domain Join 
+![Windows 11 Domain Join](screenshots/02-windows11-domain-join.png)
+
+### Group Policy Configuration
+![Group Policy](screenshots/03-gpo-verification.png)
+
+### SMB File Share 
+![SMB File Share](screenshots/04-smb-file-share-test.png)
+
+### DNS Troubleshooting - Before
+![DNS Error](screenshots/05-dns-error-before.png)
+
+### DNS Troubleshooting - After 
+![DNS Resolved](screenshots/06-dns-error-resolved..png)
